@@ -269,3 +269,17 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .tl-min { text-align: left; color: var(--muted); }
 .sim-notes { margin: 10px 0 0; padding-inline-start: 18px; font-size: 13px; color: var(--ink-2); }
 @media (max-width: 720px) { .tl-row { grid-template-columns: 100px 1fr 50px; font-size: 12px; } }
+
+/* مكتبة الموارد (P4) */
+.res-add { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.res-add input { flex: 1; min-width: 220px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; }
+.tag-filter { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
+.tag { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 4px 12px; font-size: 12px; cursor: pointer; color: var(--ink-2); }
+.tag.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+.tag.small { padding: 2px 8px; font-size: 11px; cursor: default; background: #f1f4f2; }
+.modal-box.wide { max-width: 720px; width: 92vw; }
+.res-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin: 12px 0; }
+.res-item { border: 1px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; cursor: pointer; text-align: center; }
+.res-item img { width: 100%; height: 88px; object-fit: contain; border-radius: 8px; background: #f6f7f5; }
+.res-item span { display: block; font-size: 12px; margin-top: 6px; color: var(--ink-2); }
+.res-item em { display: block; font-size: 11px; color: var(--muted); font-style: normal; }
