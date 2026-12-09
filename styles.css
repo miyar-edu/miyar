@@ -292,3 +292,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .diagram-item span { display: block; font-weight: 700; margin-top: 8px; }
 .diagram-item em { display: block; font-size: 12px; color: var(--muted); font-style: normal; }
 @media (max-width: 720px) { .diagram-grid { grid-template-columns: 1fr; } }
+
+/* صورة الشريحة في المعاينة (إصلاح تجاوز الحجم) */
+.pv-slide .pv-img { position: absolute; left: 3%; bottom: 9%; max-width: 46%; max-height: 64%; object-fit: contain; border-radius: 10px; }
+.pv-slide.has-img .pv-body { max-width: 52%; }
