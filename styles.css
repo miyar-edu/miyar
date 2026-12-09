@@ -50,6 +50,13 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .nav a.on { background: var(--brand); color: #fff; }
 
 .main { flex: 1; width: min(1180px, 100%); margin: 0 auto; padding: clamp(16px, 3vw, 34px); }
+.screen-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 9px clamp(16px, 3vw, 34px); font-size: 12.5px; color: var(--muted); background: #f7f8f5; border-bottom: 1px solid var(--line); }
+.screen-status .ss-dot { width: 8px; height: 8px; border-radius: 50%; background: #9aa09a; flex: 0 0 auto; }
+.screen-status.ok .ss-dot { background: #2e8b57; }
+.screen-status.part .ss-dot { background: #d08a1e; }
+.screen-status.no .ss-dot { background: #b8bcb4; }
+.screen-status .ss-label { font-weight: 700; color: #3c423a; }
+.screen-status .ss-text { line-height: 1.7; }
 .foot { text-align: center; color: var(--muted); font-size: 12px; padding: 18px; border-top: 1px solid var(--line); }
 
 .btn {
