@@ -511,6 +511,20 @@ th{background:#eef4f3}.q{margin:0 0 14px}.qt{font-weight:600}.q ul{list-style:no
         <ul class="lib-list">${a("form").map(n=>`<li><b>${z(n.name)}</b><span>${Ft(n.addedAt)}</span><button class="link" data-del-lib="${n.id}">\u062D\u0630\u0641</button></li>`).join("")||'<li class="muted">\u0644\u0627 \u064A\u0648\u062C\u062F</li>'}</ul>
       </div>
     </div>
+    <div class="panel">
+      <h2>\u0645\u0648\u0627\u0631\u062F \u0627\u0644\u062F\u0631\u0633</h2>
+      <p class="hint">\u0635\u0648\u0631 \u0648\u0645\u062E\u0637\u0637\u0627\u062A \u0648\u0645\u0644\u0641\u0627\u062A \u0645\u0633\u0627\u0639\u062F\u0629\u060C \u0645\u0639 \u0648\u0633\u0648\u0645 \u0644\u0644\u0628\u062D\u062B. \u0627\u0644\u0635\u0648\u0631 \u064A\u0645\u0643\u0646 \u0625\u062F\u0631\u0627\u062C\u0647\u0627 \u0641\u064A \u0623\u064A \u0634\u0631\u064A\u062D\u0629.</p>
+      <div class="res-add">
+        <label class="upload-mini">\u0625\u0636\u0627\u0641\u0629 \u0645\u0648\u0631\u062F<input type="file" hidden id="lib-resource"></label>
+        <input id="lib-tags" placeholder="\u0648\u0633\u0648\u0645 \u0645\u0641\u0635\u0648\u0644\u0629 \u0628\u0641\u0627\u0635\u0644\u0629\u060C \u0645\u062B\u0627\u0644: \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A\u060C \u0645\u062E\u0637\u0637">
+      </div>
+      ${t.length?`<div class="tag-filter">${t.map(([n,r])=>`<button class="tag ${$.libTag===n?"on":""}" data-tag="${z(n)}">${z(n)} (${r})</button>`).join("")}${$.libTag?'<button class="tag" data-tag="">\u0643\u0644 \u0627\u0644\u0645\u0648\u0627\u0631\u062F</button>':""}</div>`:""}
+      <ul class="lib-list">
+        ${e.map(n=>`<li><b>${z(n.name)}</b>
+          <span>${(n.tags||[]).map(r=>`<span class="tag small">${z(r)}</span>`).join(" ")||'<em class="muted">\u0628\u0644\u0627 \u0648\u0633\u0648\u0645</em>'} \xB7 ${Math.max(1,Math.round((n.size||0)/1024))} \u0643.\u0628</span>
+          <button class="link" data-del-lib="${n.id}">\u062D\u0630\u0641</button></li>`).join("")||'<li class="muted">\u0644\u0627 \u062A\u0648\u062C\u062F \u0645\u0648\u0627\u0631\u062F \u0628\u0639\u062F.</li>'}
+      </ul>
+    </div>
   `,{active:"library"});let s=async(n,r)=>{n&&(await ot.put("library",{id:ae("lib"),kind:r,name:n.name,addedAt:Date.now(),blob:n}),ht("\u062A\u0645\u062A \u0627\u0644\u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u0627\u0644\u0645\u0643\u062A\u0628\u0629.","ok"),Js())},i=Y("#lib-resource");i&&i.addEventListener("change",async n=>{let r=n.target.files[0];if(!r)return;let l=(Y("#lib-tags")&&Y("#lib-tags").value||"").split(/[,،]/).map(c=>c.trim()).filter(Boolean).slice(0,6);await ot.put("library",{id:ae("lib"),kind:"resource",name:r.name,type:r.type,size:r.size,tags:l,addedAt:Date.now(),blob:r}),ht("\u0623\u064F\u0636\u064A\u0641 \u0627\u0644\u0645\u0648\u0631\u062F"+(l.length?" \u0628\u0648\u0633\u0648\u0645: "+l.join("\u060C "):" \u0628\u0644\u0627 \u0648\u0633\u0648\u0645")+".","ok"),Js()}),_t("[data-tag]").forEach(n=>n.addEventListener("click",()=>{$.libTag=n.dataset.tag||null,Js()})),Y("#lib-template")&&Y("#lib-template").addEventListener("change",n=>s(n.target.files[0],"template")),Y("#lib-form")&&Y("#lib-form").addEventListener("change",n=>s(n.target.files[0],"form")),_t("[data-del-lib]").forEach(n=>n.addEventListener("click",async()=>{await ot.del("library",n.dataset.delLib),Js()}))}async function qh(){let a=$.settings;de(`
     <section class="page-head"><h1>\u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A</h1><p>\u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0641\u062A\u0631\u0627\u0636\u064A\u0629 \u062A\u064F\u0633\u062A\u062E\u062F\u0645 \u0641\u064A \u0643\u0644 \u0639\u0631\u0636 \u062C\u062F\u064A\u062F.</p></section>
     <div class="panel">
