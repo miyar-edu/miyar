@@ -254,3 +254,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .omega-pill.warn { background: rgba(196,138,18,.16); color: #8a5e0b; }
 .omega-pill.bad { background: rgba(180,45,45,.14); color: #a02424; }
 .img-pick { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.card select { width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; font: inherit; color: var(--ink); }
+.table-scroll { max-height: 300px; overflow: auto; border-radius: 10px; }
+.table-scroll table.tbl { margin: 0; }
