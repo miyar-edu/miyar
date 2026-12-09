@@ -258,3 +258,14 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .card select { width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; font: inherit; color: var(--ink); }
 .table-scroll { max-height: 300px; overflow: auto; border-radius: 10px; }
 .table-scroll table.tbl { margin: 0; }
+
+/* الذكاء التربوي (P3) */
+.map-node:hover circle { filter: brightness(1.15); }
+.map-focus { margin-top: 10px; padding: 10px 12px; background: #f4f7f5; border-radius: 10px; }
+.tl-row { display: grid; grid-template-columns: 150px 1fr 60px; align-items: center; gap: 10px; margin: 6px 0; font-size: 13px; }
+.tl-name { color: var(--ink-2); }
+.tl-bar { background: #eef1ee; border-radius: 999px; height: 12px; overflow: hidden; }
+.tl-bar i { display: block; height: 100%; background: linear-gradient(90deg, #0f6b4c, #2e8b57); }
+.tl-min { text-align: left; color: var(--muted); }
+.sim-notes { margin: 10px 0 0; padding-inline-start: 18px; font-size: 13px; color: var(--ink-2); }
+@media (max-width: 720px) { .tl-row { grid-template-columns: 100px 1fr 50px; font-size: 12px; } }
