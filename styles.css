@@ -302,3 +302,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .net-pill.on { background: rgba(16,122,87,.12); color: #0f6b4c; border-color: rgba(16,122,87,.25); }
 .net-pill.off { background: rgba(196,138,18,.16); color: #8a5e0b; border-color: rgba(196,138,18,.3); }
 @media (max-width: 860px) { .net-pill { display: none; } }
+
+/* المسار المرئي (P5) */
+.run-path { overflow-x: auto; padding: 6px 0 2px; }
+.run-path svg { display: block; }
