@@ -296,3 +296,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
 /* صورة الشريحة في المعاينة (إصلاح تجاوز الحجم) */
 .pv-slide .pv-img { position: absolute; left: 3%; bottom: 9%; max-width: 46%; max-height: 64%; object-fit: contain; border-radius: 10px; }
 .pv-slide.has-img .pv-body { max-width: 52%; }
+
+/* مراقب الاتصال (P5) */
+.net-pill { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: #eef1ee; color: #55605a; border: 1px solid var(--line); }
+.net-pill.on { background: rgba(16,122,87,.12); color: #0f6b4c; border-color: rgba(16,122,87,.25); }
+.net-pill.off { background: rgba(196,138,18,.16); color: #8a5e0b; border-color: rgba(196,138,18,.3); }
+@media (max-width: 860px) { .net-pill { display: none; } }
